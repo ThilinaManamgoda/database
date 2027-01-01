@@ -1,0 +1,14 @@
+name: Small 1080p - Movie Oversized
+description: Movies too large to keep. The minimum is exclusive, the maximum inclusive.
+tags:
+- Size
+conditions:
+- name: Size
+  type: size
+  required: true
+  negate: false
+  minSize: '15'
+  maxSize: '1000'
+  minSizeUnit: GB
+  maxSizeUnit: GB
+tests: []

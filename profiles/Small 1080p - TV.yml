@@ -1,0 +1,62 @@
+name: Small 1080p - TV
+description: Prefers small 1080p files, then larger 1080p, then 720p. Original-language or
+  English audio.
+tags:
+- 1080p
+upgradesAllowed: false
+minCustomFormatScore: 0
+upgradeUntilScore: 240
+minScoreIncrement: 1
+custom_formats: []
+custom_formats_radarr: []
+custom_formats_sonarr:
+- name: Small 1080p - TV Small
+  score: 200
+- name: Small 1080p - TV Medium
+  score: 100
+- name: x265
+  score: 20
+- name: h265
+  score: 20
+- name: Small 1080p - Wrong Audio
+  score: -999999
+- name: Dolby Vision
+  score: -999999
+- name: Upscaled
+  score: -999999
+- name: Full Disc
+  score: -999999
+- name: Remux
+  score: -999999
+- name: Remux (Source)
+  score: -999999
+- name: TV Extras
+  score: -999999
+qualities:
+- id: -1
+  name: 1080p Small
+  description: All 1080p WEB and Bluray encodes, so the score decides between them.
+  qualities:
+  - id: 9
+    name: WEBDL-1080p
+  - id: 11
+    name: WEBRip-1080p
+  - id: 10
+    name: Bluray-1080p
+- id: 12
+  name: HDTV-1080p
+- id: -2
+  name: 720p Fallback
+  description: Fallback to 720p when 1080p cannot be found.
+  qualities:
+  - id: 14
+    name: WEBDL-720p
+  - id: 15
+    name: WEBRip-720p
+  - id: 13
+    name: Bluray-720p
+upgrade_until:
+  id: -1
+  name: 1080p Small
+  description: All 1080p WEB and Bluray encodes, so the score decides between them.
+language: any

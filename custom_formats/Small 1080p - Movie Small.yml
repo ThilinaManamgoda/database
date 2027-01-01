@@ -1,0 +1,14 @@
+name: Small 1080p - Movie Small
+description: Small movies. The minimum is exclusive, the maximum inclusive.
+tags:
+- Size
+conditions:
+- name: Size
+  type: size
+  required: true
+  negate: false
+  minSize: '1'
+  maxSize: '3'
+  minSizeUnit: GB
+  maxSizeUnit: GB
+tests: []

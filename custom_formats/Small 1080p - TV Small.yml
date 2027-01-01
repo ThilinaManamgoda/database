@@ -1,0 +1,14 @@
+name: Small 1080p - TV Small
+description: Small TV episodes. The minimum is exclusive, the maximum inclusive.
+tags:
+- Size
+conditions:
+- name: Size
+  type: size
+  required: true
+  negate: false
+  minSize: '0.3'
+  maxSize: '2'
+  minSizeUnit: GB
+  maxSizeUnit: GB
+tests: []
