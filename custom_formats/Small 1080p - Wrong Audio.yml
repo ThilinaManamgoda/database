@@ -1,0 +1,25 @@
+name: Small 1080p - Wrong Audio
+description: Matches releases with neither original-language nor English audio. A release
+  with an unknown language does not match.
+tags:
+- Language
+conditions:
+- name: Has Original
+  type: language
+  language: original
+  exceptLanguage: false
+  required: true
+  negate: true
+- name: Has English
+  type: language
+  language: english
+  exceptLanguage: false
+  required: true
+  negate: true
+- name: Has Unknown
+  type: language
+  language: unknown
+  exceptLanguage: false
+  required: true
+  negate: true
+tests: []

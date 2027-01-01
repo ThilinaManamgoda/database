@@ -1,0 +1,14 @@
+name: Small 1080p - Movie Medium
+description: Medium movies. The minimum is exclusive, the maximum inclusive.
+tags:
+- Size
+conditions:
+- name: Size
+  type: size
+  required: true
+  negate: false
+  minSize: '3'
+  maxSize: '7'
+  minSizeUnit: GB
+  maxSizeUnit: GB
+tests: []
